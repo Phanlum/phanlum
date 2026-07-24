@@ -1,16 +1,26 @@
-## Hi there 👋
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Leung Hoi Yu Adrian"
+        self.online_alias = "Phanlum"
+        self.role = "Highschooler"
+        self.loc = "Hong Kong SAR, China"
+        
+    def current_focus(self) -> dict:
+        return {
+            "learning": ["Java", "Databases"],
+            "building": ["Minecraft Mods","AI Regression Model"]
+        }
 
-<!--
-**Phanlum/Phanlum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+    def tech_stack(self) -> list:
+        return ["Python", "Javascript", "SQL"]
 
-Here are some ideas to get you started:
+    def contact(self) -> dict:
+        return {
+            "website": "://phanlum.pages.dev"
+        }
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+if __name__ == "__main__":
+    me = Developer()
+    print(f"Hello World!, I'm {me.name}!")
+```
