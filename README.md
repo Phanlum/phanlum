@@ -9,7 +9,7 @@ class Developer:
     def current_focus(self) -> dict:
         return {
             "learning": ["Java", "Databases"],
-            "building": ["Minecraft Mods","AI Regression Model"]
+            "building": ["Minecraft Mods","AI Health Application","Mini Bus Terminal"]
         }
 
     def tech_stack(self) -> list:
